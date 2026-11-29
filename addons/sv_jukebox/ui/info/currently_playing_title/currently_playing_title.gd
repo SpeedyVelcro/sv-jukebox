@@ -60,7 +60,7 @@ func _update_text() -> void:
 	if ui_controller == null:
 		# Fail silently if not ready. This can be called if other export variables
 		# are set before the ui_controller, which is normal.
-		if not _readied:
+		if _readied:
 			push_error("UI controller not set on currently playing title label. Text will be default.")
 		text = default_title
 		return
