@@ -282,6 +282,14 @@ layout_mode = 2
 layout_mode = 2
 alignment = 1
 
+[node name="ReferenceRect" type="ReferenceRect" parent="Control/JukeboxControl/VBoxContainer/HBoxContainer2" unique_id=2009563815]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SceneChangeButton" type="Button" parent="Control/JukeboxControl/VBoxContainer/HBoxContainer2" unique_id=248499603]
+layout_mode = 2
+text = "Test Scene Change"
+
 [node name="JukeboxBackButton" type="Button" parent="Control/JukeboxControl/VBoxContainer/HBoxContainer2" unique_id=1549940574]
 layout_mode = 2
 text = "Back To Sim"
@@ -305,4 +313,5 @@ text = "Back To Sim"
 [connection signal="pressed" from="Control/SimControl/VBoxContainer/HBoxContainer2/VBoxContainer/RemoveAllUnlocksButton" to="." method="_on_remove_all_unlocks_button_pressed"]
 [connection signal="pressed" from="Control/SimControl/VBoxContainer/HBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]
 [connection signal="pressed" from="Control/SimControl/VBoxContainer/HBoxContainer/ToJukeboxButton" to="." method="_on_to_jukebox_button_pressed"]
+[connection signal="pressed" from="Control/JukeboxControl/VBoxContainer/HBoxContainer2/SceneChangeButton" to="." method="_on_scene_change_button_pressed"]
 [connection signal="pressed" from="Control/JukeboxControl/VBoxContainer/HBoxContainer2/JukeboxBackButton" to="." method="_on_jukebox_back_button_pressed"]

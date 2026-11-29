@@ -82,3 +82,9 @@ func _on_to_jukebox_button_pressed() -> void:
 func _on_jukebox_back_button_pressed() -> void:
 	$Control/SimControl.visible = true
 	$Control/JukeboxControl.visible = false
+
+
+func _on_scene_change_button_pressed() -> void:
+	(func () -> void:
+		get_tree().change_scene_to_file(scene_file_path)
+	).call_deferred()
