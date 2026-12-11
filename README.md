@@ -6,7 +6,7 @@ UI for playing game soundtracks in-game from the menu.
 ![Screenshot of jukebox UI](readme_screenshot.png)
 
 ## Dependencies
-- Requires [Godot 4.7](https://godotengine.org/download/4.x)
+- Requires [Godot 4.8](https://godotengine.org/download/4.x)
 
 ## Installation
 - Download the archive `sv-jukebox-addon-vX.X.X.zip` from the
